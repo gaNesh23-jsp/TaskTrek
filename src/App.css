@@ -1,0 +1,41 @@
+.app{
+  display : grid;
+  grid-template-rows : 150px auto;
+}
+.app_main{
+  display: flex;
+  justify-content: space-evenly;
+  padding: 20px 8%;
+}
+.task_column{
+  width: 33.33%;
+  background-color: white;
+  margin: 20px;
+}
+.task_column {
+  display: flex;
+  justify-content: center;   /* horizontal center */
+  align-items: center;       /* vertical center */
+  padding: 10px;
+}
+
+.task_column {
+  padding: 10px;
+}
+
+.Tag_header {
+  display: flex;
+  align-items: center;   /* vertical alignment */
+  gap: 10px;             /* space between image and text */
+  margin: 0;
+  font-style: italic;
+  cursor: pointer;
+
+
+}
+
+.Tag_image {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}

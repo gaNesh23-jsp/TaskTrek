@@ -1,0 +1,40 @@
+/* Task_Column.css */
+
+.task_column {
+  background-color: #f9fafb;
+  border-radius: 12px;
+  padding: 14px;
+
+  width: 400px;          /* ↓ reduced from 280px */
+  min-height: 100px;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* Heading container */
+.task_heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e5e7eb;
+
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Icon styling */
+.task_icon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}

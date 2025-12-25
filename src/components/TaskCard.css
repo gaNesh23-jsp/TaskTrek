@@ -1,0 +1,71 @@
+/* TaskCard.css */
+
+.taskcard {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 24px;
+
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.taskcard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* Task text */
+.tasktext {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.0;
+  margin: 0;
+}
+
+/* Bottom row */
+.task_Bottom_line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Tags container */
+.tagname {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+/* Delete Button */
+
+.deletebutton {
+  background-color: whitesmoke;        /* red */
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.deletebutton:hover {
+  background-color: gray;
+  transform: scale(1.05);
+}
+
+.deletebutton:active {
+  transform: scale(0.95);
+}
+
+.deletebutton:focus {
+  outline: none;
+}

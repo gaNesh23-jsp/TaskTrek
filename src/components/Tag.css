@@ -1,0 +1,14 @@
+.tag {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1.5px solid #6366f1;
+  background: transparent;
+  color: #6366f1;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.tag:hover {
+  background: blue;
+  color: #ffffff;
+}
